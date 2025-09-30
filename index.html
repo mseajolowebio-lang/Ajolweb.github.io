@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ajoloweb.io</title>
+  <link rel="icon" href="img/general/Logo-nav.ico" type="image/x-icon">
+
+  <!-- Estilos personalizados -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+
+  <!-- AOS CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+<!--animacion letras-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+  <!-- Splitting.js CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/splitting/dist/splitting.css" />
+  <script src="https://unpkg.com/splitting/dist/splitting.min.js"></script>
+</head>
+
+<body>
+  <!-- Fondo de partículas -->
+  <div id="particles-js"></div>
+
+  <!-- Encabezado con logo y navegación -->
+  <header class="navbar navbar-expand-lg navbar-dark bg-dark px-4">
+    <a class="navbar-brand d-flex align-items-center" href="index.html">
+      <img src="img/Logo-pagina.png" alt="Ajolweb Logo" width="40" height="40" class="me-2">
+      <span id="logoAnimado" data-splitting>Ajolweb.io</span>
+
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+<div class="collapse navbar-collapse" id="navbarNav">
+  <ul class="navbar-nav ms-auto">
+    <li class="nav-item"><a class="nav-link active textoAnimado" href="index.html" data-splitting>Inicio</a></li>
+    <li class="nav-item"><a class="nav-link textoAnimado" href="manejo-redes.html" data-splitting>Manejo redes</a></li>
+    <li class="nav-item"><a class="nav-link textoAnimado" href="paginas-web.html" data-splitting>Páginas Web</a></li>
+    <li class="nav-item"><a class="nav-link textoAnimado" href="contacto.html" data-splitting>Contacto</a></li>
+  </ul>
+</div>
+
+  </header>
+
+  <!-- Frase principal -->
+  <section class="container my-5">
+    <div data-aos="fade-up" data-aos-delay="700" class="text-white">
+      <h2 class="animate__bounce">Ajoloweb.io</h2>
+      <p class="animate__bounce">"De las redes a la web hacemos que tu marca brille"</p>
+    </div>
+  </section>
+
+  <!-- Sección ¿Quiénes somos? -->
+  <section id="quienes-somos" class="container my-5">
+    <h2 class="text-center mb-4" data-aos="fade-up" id="div-index">¿Quiénes somos?</h2>
+    <div class="row" id="div-index">
+      <div class="col-md-6" data-aos="fade-right" data-aos-delay="200" id="div-index">
+        <p >Somos un grupo de estudiantes apasionados por la tecnología, el diseño web y la programación.</p>
+        <p class="text-white">Ajolweb.io nació como un proyecto académico, pero se ha convertido en una plataforma para mostrar nuestras habilidades, ideas y soluciones reales.</p>
+        <p class="text-white">Creemos en aprender haciendo, en compartir conocimiento y en construir herramientas que funcionen en el mundo real.</p>
+      </div>
+      <div class="col-md-6">
+        <ul class="list-group">
+          <li class="list-group-item" data-aos="fade-left" data-aos-delay="300" id="li-index">🎯 Proyectos funcionales desarrollados en C, JavaScript y HTML</li>
+          <li class="list-group-item" data-aos="fade-left" data-aos-delay="400" id="li-index">🧠 Enfoque práctico y modular en diseño web</li>
+          <li class="list-group-item" data-aos="fade-left" data-aos-delay="500" id="li-index">📚 Aprendizaje colaborativo y constante</li>
+          <li class="list-group-item" data-aos="fade-left" data-aos-delay="600" id="li-index">🌐 Visión de crear soluciones escalables para distintos usuarios</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Carrusel de proyectos destacados -->
+  <section class="container my-5">
+    <div data-aos="fade-up" data-aos-delay="900" class="text-white" >
+      <h2>Proyectos destacados</h2>
+    </div>
+
+    <div id="carouselExample" class="carousel slide" data-aos="zoom-in" data-aos-delay="1000">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="img/portafolio-web/Creador/pagina-web-carros.png" class="d-block w-100" alt="Proyecto 1">
+        </div>
+        <div class="carousel-item">
+          <img src="img/portafolio-web/Creador/BFC.jpeg" class="d-block w-100" alt="Proyecto 2">
+        </div>
+        <div class="carousel-item">
+          <img src="img/portafolio-web/Creador/BFINICIO.jpeg" class="d-block w-100" alt="Proyecto 3">
+        </div>
+        <div class="carousel-item">
+          <img src="img/portafolio-web/Creador/SBA.jpeg" class="d-block w-100" alt="Proyecto 4">
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Anterior</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Siguiente</span>
+      </button>
+    </div>
+  </section>
+    
+   <main>
+    <!-- Tu header, sección de contacto, etc. -->
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="bg-dark text-white text-center py-3">
+    <p>&copy; 2025 Eduardo. Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+  <script src="http://threejs.org/examples/js/libs/stats.min.js"></script>
+  <script src="script.js"></script>  
+
+</body>
+</html>
+

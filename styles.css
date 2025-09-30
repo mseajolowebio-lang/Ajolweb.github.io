@@ -1,0 +1,137 @@
+/* ---- Reset general ---- */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+  font-size: 75%;
+  background: #f4f4f4;
+  color: #ffffff;
+}
+
+/* ---- Encabezado ---- */
+header {
+  background: #000;
+  color: #fff;
+  padding: 1rem;
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+
+/* ---- Canvas de partículas ---- */
+canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: -1;
+  pointer-events: none;
+  display: block;
+}
+
+/* ---- Contenedor de partículas ---- */
+#particles-js {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  background-color: #000;
+  background-repeat: repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+/* ---- Contador de partículas ---- */
+.count-particles {
+  background: #000022;
+  position: absolute;
+  top: 48px;
+  left: 0;
+  width: 80px;
+  color: #13e8e9;
+  font-size: 0.8em;
+  text-align: left;
+  text-indent: 4px;
+  line-height: 14px;
+  padding-bottom: 2px;
+  font-family: Helvetica, Arial, sans-serif;
+  font-weight: bold;
+  border-radius: 0 0 3px 3px;
+  z-index: 3;
+}
+
+.js-count-particles {
+  font-size: 1.1em;
+}
+
+#stats {
+  border-radius: 3px 3px 0 0;
+  overflow: hidden;
+  margin-top: 1px;
+  margin-left: 1px;
+  -webkit-user-select: none;
+}
+
+/* ---- Estructura general ---- */
+header,
+section,
+footer {
+  position: relative;
+  z-index: 1;
+}
+
+section {
+  padding: 2rem;
+  margin: 1rem;
+  background: rgba(0, 0, 0, 0.6);
+  border-radius: 8px;
+}
+
+/* ---- Elementos personalizados ---- */
+#li-index,
+#div-index {
+  color: #ffffff;
+  background-color: transparent;
+  background-image: none;
+  border: 0;
+}
+
+#correo,
+#nombre,
+#numWhatsapp,
+#mensaje {
+  background-color: transparent;
+  color: white;
+  border: 1px solid #4e4e4e;
+}
+
+/* ---- Centrador de contenido ---- */
+.centrado {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+  background: transparent;
+  color: white;
+  text-align: center;
+}
+
+/* ---- Imágenes en secciones ---- */
+.imagen img {
+  max-width: 100%;
+  height: auto;
+  max-height: 400px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+}
+
+/* ---- Imágenes en carruseles ---- */
+.carousel-item img {
+  max-height: 500px;
+  object-fit: contain;
+  width: auto;
+  margin: 0 auto;
+}
